@@ -1,0 +1,111 @@
+.place-order-page {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  }
+  
+  .place-order-page h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 2rem;
+  }
+  
+  /* Review sections */
+  .review-section {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+  
+  .review-block {
+    flex: 1 1 300px;
+    padding: 1rem;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+  }
+  
+  .review-block h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #007bff;
+  }
+  
+  .edit-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .edit-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Order Summary */
+  .order-summary {
+    margin-bottom: 2rem;
+  }
+  
+  .order-summary h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #222;
+  }
+  
+  .order-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    border-top: 2px solid #007bff;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin-top: 1.2rem;
+  }
+  
+  /* Action Button */
+  .place-order-button {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .place-order-button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .review-section {
+      flex-direction: column;
+    }
+  
+    .order-total {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+  
+    .place-order-button {
+      width: 100%;
+    }
+  }
+  

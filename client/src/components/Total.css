@@ -1,0 +1,25 @@
+.total-box {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-top: 2px solid #007bff;
+    border-radius: 6px;
+    text-align: center;
+  }
+  
+  .total-amount {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #222;
+    display: flex;
+    justify-content: space-between;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  
+  .total-note {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 0.5rem;
+  }
+  

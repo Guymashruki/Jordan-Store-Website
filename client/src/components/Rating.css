@@ -1,0 +1,31 @@
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 1rem;
+    color: #f8e825; /* זהב לכוכבים */
+  }
+  
+  .rating i {
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+  }
+  
+  .rating i:hover {
+    transform: scale(1.15);
+  }
+  
+  .rating-text {
+    margin-left: 8px;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+  .rating-editable span {
+    cursor: pointer;
+  }
+  
+  .rating-editable i:hover {
+    color: #ffc107;
+  }
+  

@@ -1,0 +1,20 @@
+import { GET_REQUEST, GET_SUCCESS, GET_FAIL } from "./Actions.js";
+
+export const initState = {
+  loading: true,
+  error: "",
+  products: [],
+};
+
+
+// HomePageReducer function to manage the state of the home page
+export const HomePageReducer = (state, { type, payload }) => {
+  switch (type) {
+    case GET_REQUEST:
+      return { ...state, loading: true };
+    case GET_SUCCESS:
+      return { ...state, loading: false, products: payload };
+    case GET_FAIL:
+      return { ...state, loading: false, error: payload };
+  }
+};

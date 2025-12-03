@@ -1,0 +1,52 @@
+.message-box {
+    position: relative;
+    padding: 1rem 1.2rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 1rem 0;
+    line-height: 1.5;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #666;
+    background: none;
+    border: none;
+    cursor: pointer;
+    line-height: 1;
+  }
+  
+  .close-btn:hover {
+    color: #000;
+  }
+  
+  /* צבעים לפי סוג ההודעה */
+  .message-box.info {
+    background-color: #e7f3ff;
+    border: 1px solid #90c8ff;
+    color: #084298;
+  }
+  
+  .message-box.success {
+    background-color: #d1f7e8;
+    border: 1px solid #59d3a4;
+    color: #146c43;
+  }
+  
+  .message-box.warning {
+    background-color: #fff3cd;
+    border: 1px solid #ffecb5;
+    color: #664d03;
+  }
+  
+  .message-box.error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    color: #842029;
+  }
+  
